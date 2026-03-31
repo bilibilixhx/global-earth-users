@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Real-time Users Earth</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Three.js -->
+    <script src="https://unpkg.com/three"></script>
+    <!-- Load Globe.gl -->
+    <script src="https://unpkg.com/globe.gl"></script>
+    <!-- Load Socket.IO -->
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <div id="globe-container"></div>
+    
+    <div id="overlay">
+        <div class="intro">
+            <h1>Eathe</h1>
+            <p>Explore real-time users around the globe.</p>
+            <button id="enter-btn">Enter Earth</button>
+            <div id="status-message"></div>
+        </div>
+    </div>
+
+    <!-- UI Elements for stats -->
+    <div id="stats-panel" class="hidden">
+        <div class="stat-item">
+            <span class="stat-label">Online Users:</span>
+            <span id="user-count" class="stat-value">0</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
